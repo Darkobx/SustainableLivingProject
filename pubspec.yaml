@@ -1,0 +1,35 @@
+name: sustainable_living_guide
+description: "Sustainable Living Guide — an all-in-one app to track impact and live greener."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  intl: ^0.20.2
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  background_color: "#000000"
+  adaptive_icon_background: "#000000"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

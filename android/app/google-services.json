@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "47601301346",
+    "project_id": "slg-project-2026",
+    "storage_bucket": "slg-project-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47601301346:android:8c1002d8032c5657f81e3b",
+        "android_client_info": {
+          "package_name": "com.sustainableliving.sustainable_living_guide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs79qf_SFz_Tpfs8DTw-MruWZsI_RkI1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
